@@ -1,0 +1,4 @@
+DHASHAAYANEE A/P SHANMUGANATHAN <br>
+18DIT24F1055 <br>
+DIT5E <br>
+Projek ini dibangunkan menggunakan Python untuk mengesahkan nama dan nombor kad pengenalan (No. KP) serta mengira umur pengguna berdasarkan No. KP Malaysia. <br>
